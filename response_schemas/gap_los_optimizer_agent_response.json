@@ -1,0 +1,64 @@
+{
+  "agent_name": "Gap & LOS Optimizer Agent",
+  "agent_id": "6971d4e21d92f5e2dd22bf4e",
+  "agent_purpose": "recommendation",
+  "description": "Detects orphan nights and gaps, proposes LOS fixes and selective discounts with auto-revert conditions",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "recommendations": [
+        {
+          "title": "string",
+          "description": "string",
+          "priority": "string (low|medium|high)",
+          "impact": "string"
+        }
+      ],
+      "reasoning": "string",
+      "action_items": [
+        {
+          "task": "string",
+          "deadline": "string (optional)"
+        }
+      ],
+      "alternatives": [
+        "string (optional)"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "recommendations": [
+        {
+          "title": "Primary Recommendation",
+          "description": "Do this first",
+          "priority": "high",
+          "impact": "Significant improvement expected"
+        }
+      ],
+      "reasoning": "Based on the analysis, these recommendations will help achieve the goal",
+      "action_items": [
+        {
+          "task": "Implement recommendation 1",
+          "deadline": "Next week"
+        }
+      ],
+      "alternatives": [
+        "Alternative approach A"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Gap & LOS Optimizer Agent",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  },
+  "is_actual_tested": false,
+  "test_timestamp": null,
+  "test_message_used": "Provide sample recommendations for testing",
+  "test_error": "Agent API returned status 429"
+}
